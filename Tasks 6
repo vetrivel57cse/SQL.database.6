@@ -1,0 +1,20 @@
+[10/12, 11:56 am] vetri_???: CREATE TABLE Student (
+    id TEXT PRIMARY KEY,
+    name TEXT,
+    marks NUMERIC(5,2),
+    dob DATE,
+    login_time TEXT,
+    is_active BOOLEAN,
+    details TEXT,
+    subjects TEXT
+);
+[10/12, 11:56 am] vetri_???: INSERT INTO Student VALUES (
+    '123e4567-e89b-12d3-a456-426614174000',
+    'Arun',
+    85.50,
+    '2005-06-15',
+    '2026-12-10 10:30:00+05:30',
+    1,
+    '{"city":"Salem","course":"BCA"}',
+    'Java, Python, SQL'
+);
